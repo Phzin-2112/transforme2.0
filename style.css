@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 0.75rem;
+  border: none;
+  cursor: cell;
+  color: #ffffff; /* texto branco */
+  background-color: #000000; /* fundo preto */
+  transition: color 0.5s ease;
+}
+
+/* Container principal */
+.container-pai {
+  width: 300px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 25px 30px;
+  background: #000000;
+  backdrop-filter: none;
+  position: relative;
+  overflow: visible;
+  z-index: 0;
+  box-shadow: none;
+  border: 2px solid #ffffff; /* borda branca simples */
+}
+
+/* Remove borda animada */
+.container-pai::before {
+  content: none;
+}
+
+/* Conteúdo dentro do container */
+.container-pai > * {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+  text-shadow: none;
+  user-select: text;
+}
+
+/* Botões cinza claro com hover escuro */
+.container-button {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 320px;
+  margin: 25px auto 0;
+}
+
+.btn {
+  cursor: pointer;
+  width: 110px;
+  padding: 5px 0;
+  border-radius: 12px;
+  background: #cccccc;
+  color: #000000;
+  font-weight: 900;
+  font-size: 1rem;
+  text-align: center;
+  box-shadow: none;
+  border: 2px solid #ffffff;
+  transition: all 0.4s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  background: #444444;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: 900;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 25%;
+  color: #ffffff;
+  text-shadow: none;
+  gap: 14px;
+}
+
+/* Remove sombra da imagem */
+.cabecalho img {
+  filter: none;
+  width: 40px;
+  height: 30px;
+}
+
+/* Rodapé */
+.rodape {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  font-size: 0.8rem;
+  color: #ffffff;
+  margin-top: auto;
+  user-select: none;
+  background-color: transparent;
+  letter-spacing: 0.08em;
+  text-shadow: none;
+}
+
+.rodape a {
+  cursor: pointer;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.rodape a:hover {
+  color: #cccccc;
+  text-decoration: underline;
+  text-shadow: none;
+}
+
+/* Inputs */
+.input-text {
+  border-radius: 14px;
+  border: 2px solid #ffffff;
+  background-color: #000000;
+  color: #ffffff;
+  cursor: text;
+  width: 100%;
+  height: 36px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  box-shadow: none;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  backdrop-filter: none;
+  user-select: text;
+  letter-spacing: 0.02em;
+}
+
+.input-text::placeholder {
+  color: #777777;
+}
+
+.input-text:focus {
+  outline: none;
+  background-color: #222222;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Caixa de resultado */
+.result {
+  border: 2px solid #ffffff;
+  width: 100%;
+  height: 100px;
+  border-radius: 16px;
+  color: #ffffff;
+  padding: 18px;
+  overflow-wrap: break-word;
+  background: #000000;
+  font-size: 0.9rem;
+  margin-top: 18px;
+  box-shadow: none;
+  user-select: text;
+  backdrop-filter: none;
+  text-shadow: none;
+  margin-bottom: 5px;
+}
